@@ -21,6 +21,7 @@ RUST = "#b8431a"    # driven by the Computer (DTE)
 TEAL = "#1d6b6a"    # driven by the Modem (DCE)
 GREY = "#a89d85"
 MUST = "#d9a441"
+GOLD = "#ffdc5e"    # text on the dark header bars (bright enough to survive printing)
 
 # signal -> (full name, DB9 pin, DB25 pin, driver)   driver: C, M, or G (ground)
 SIGNALS = [
@@ -211,8 +212,8 @@ header .stripes {{ width: 16mm; display: flex; flex-direction: column; }}
 header .stripes i {{ flex: 1; }}
 header .t {{ flex: 1; padding: 2.2mm 4mm 0; }}
 header h1 {{ margin: 0; font-size: 21pt; letter-spacing: .09em; line-height: 1; }}
-header .sub {{ margin-top: 1.6mm; font-size: 7.6pt; letter-spacing: .22em; color: {MUST}; }}
-header .rev {{ padding: 2.6mm 4mm 0 0; text-align: right; font-size: 6.6pt; letter-spacing: .1em; color: {MUST}; line-height: 1.5; }}
+header .sub {{ margin-top: 1.6mm; font-size: 7.6pt; letter-spacing: .22em; color: {GOLD}; font-weight: 700; }}
+header .rev {{ padding: 2.6mm 4mm 0 0; text-align: right; font-size: 6.6pt; letter-spacing: .1em; color: {GOLD}; font-weight: 700; line-height: 1.5; }}
 .legend {{ display: flex; gap: 5mm; align-items: center; margin: 2.2mm 0 2.4mm; padding: 1.3mm 2.5mm;
   border: 0.3mm solid {INK}; background: {PANEL}; font-size: 7.2pt; }}
 .legend b {{ letter-spacing: .06em; }}
@@ -222,7 +223,7 @@ header .rev {{ padding: 2.6mm 4mm 0 0; text-align: right; font-size: 6.6pt; lett
 .ico {{ vertical-align: middle; }}
 h2 {{ margin: 0 0 1.4mm; font-size: 9.6pt; letter-spacing: .14em; background: {INK}; color: {PAPER};
   padding: 1mm 2.4mm; display: flex; justify-content: space-between; align-items: center; }}
-h2 small {{ font-size: 6.6pt; letter-spacing: .1em; color: {MUST}; font-weight: 400; }}
+h2 small {{ font-size: 6.6pt; letter-spacing: .1em; color: {GOLD}; font-weight: 700; }}
 .row {{ display: flex; gap: 4mm; }}
 table {{ border-collapse: collapse; width: 100%; }}
 th {{ background: {PANEL}; border-top: 0.4mm solid {INK}; border-bottom: 0.4mm solid {INK};
