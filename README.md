@@ -55,3 +55,7 @@ pdftoppm -r 80 -png -singlefile rs232_cheatsheet.pdf preview
 Pin data lives in the `SIGNALS` and `MAC` tables near the top of `build.py`, and the
 colours are constants at the top of the file. The connector drawings are produced by
 `dsub()` and `din8()`.
+
+## License
+
+[MIT](LICENSE). Covers the script, the cheatsheet PDF and the preview image.
